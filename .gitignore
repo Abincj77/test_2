@@ -1,0 +1,67 @@
+# ── Python ──────────────────────────────────────────────────────
+*.py[cod]
+*$py.class
+*.pyc
+__pycache__/
+*.pyo
+
+# ── Virtual Environment ─────────────────────────────────────────
+venv/
+env/
+.venv/
+.env_backup/
+
+# ── Environment Variables (NEVER commit secrets) ─────────────────
+.env
+.env.local
+.env.production
+
+# ── Django ──────────────────────────────────────────────────────
+db.sqlite3
+db.sqlite3-journal
+
+# ── Static & Media files (generated, not source) ─────────────────
+staticfile/
+static/
+media/
+
+# ── Logs ────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Distribution / Packaging ────────────────────────────────────
+dist/
+build/
+*.egg-info/
+.eggs/
+*.egg
+
+# ── Unit test / Coverage ────────────────────────────────────────
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# ── Editor / IDE ────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.swp
+*.sln
+
+# ── OS Files ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Type checking ───────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+
+# ── Celery ──────────────────────────────────────────────────────
+celerybeat-schedule
+celerybeat.pid
+
+# Ignore migrations but keep __init__.py
+*/migrations/*.py
+!*/migrations/__init__.py
+!*/migrations/
